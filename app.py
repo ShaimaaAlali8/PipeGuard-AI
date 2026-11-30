@@ -488,6 +488,7 @@ def show_prediction():
                         index=default_index,
                         key=f"prediction_{reference_id}_{column}",
                     )
+
                 else:
                     default = reference[column]
 
@@ -728,33 +729,33 @@ def show_model_information():
             "Gradient Boosting"
         ],
         "Average Precision": [
-            0.0290,
-            0.0208,
-            0.0324
+            0.0296,
+            0.0195,
+            0.0325
         ],
         "Precision @ 0.5": [
             0.0148,
-            0.0346,
+            0.0310,
             0.0000
         ],
         "Recall @ 0.5": [
             0.7614,
-            0.1477,
+            0.0909,
             0.0000
         ],
         "F1 @ 0.5": [
-            0.0290,
-            0.0560,
+            0.0291,
+            0.0462,
             0.0000
         ],
         "Failures in Top 5%": [
-            22,
-            19,
+            23,
+            20,
             25
         ],
         "Top 5% Capture (%)": [
-            25.00,
-            21.59,
+            26.14,
+            22.73,
             28.41
         ],
     })
@@ -855,9 +856,9 @@ def show_model_information():
             2023
         ],
         "Average Precision": [
-            0.0289,
-            0.0145,
-            0.0273
+            0.0287,
+            0.0135,
+            0.0286
         ],
         "Baseline AP": [
             0.0059,
@@ -867,7 +868,7 @@ def show_model_information():
         "Top 5% Capture (%)": [
             26.92,
             14.86,
-            21.84
+            24.14
         ],
     })
 
@@ -881,12 +882,12 @@ def show_model_information():
 
     c1.metric(
         "Mean CV Average Precision",
-        "0.0235"
+        "0.0236"
     )
 
     c2.metric(
         "Mean Top-5% Capture",
-        "21.21%"
+        "21.98%"
     )
 
     st.divider()
@@ -928,7 +929,7 @@ def show_model_information():
 
     t1.metric(
         "Average Precision",
-        "0.0209"
+        "0.0208"
     )
 
     t2.metric(
